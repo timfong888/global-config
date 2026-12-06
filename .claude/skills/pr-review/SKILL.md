@@ -13,7 +13,7 @@ from the author; the skill is the same whichever model runs it. Research behind 
 
 Do this first, before reading code, so a review that shouldn't run ends within seconds. Tim's
 review rules (2026-11-18): one review per PR, at ready; re-review only after a substantial change;
-no AI review for docs, content or settings PRs; at most 2 reviews per PR. Which model runs this
+no AI review for docs, content or settings PRs. The old limit of 2 reviews per PR was lifted by Tim on 2026-12-06 ("yes, lift the cap"); a runaway guard of 10 remains. Which model runs this
 skill is set outside it (the automation or the orchestrator), not here. Use only the PR metadata, the changed-file list and the comments; don't check out code.
 
 Skip, without posting inline findings, when any of these holds:
@@ -24,13 +24,15 @@ Skip, without posting inline findings, when any of these holds:
   image or font file. Anything else (code, `package.json`, lockfiles, build or deploy config,
   `.github/workflows/**`, database rules, migrations) means review.
 - **(b) Small follow-up after a PASS.** Your latest `Verdict:` summary on this PR is PASS (a push after
-  a FAIL is always re-reviewed, within the cap in (c)), the diff from its
+  a FAIL is always re-reviewed, within the guard in (c)), the diff from its
   `Head:` sha to the current head is under about 50 changed lines, and no changed path touches
   sign-in, payments or data (paths or names containing `auth`, `login`, `signin`, `session`,
   `token`, `payment`, `billing`, `stripe`, `revenuecat`, `checkout`, `migration`, `schema`, `db`,
   `rules`, `firestore`, `sql`).
-- **(c) Cap reached.** Two `Verdict:` summaries other than SKIP have already been posted on this PR
-  (count edits of your summary to a new `Head:` as reviews).
+- **(c) Cap reached.** Ten `Verdict:` summaries other than SKIP have already been posted on this PR
+  (count edits of your summary to a new `Head:` as reviews). This is a runaway guard only. Tim lifted
+  the old limit of two on 2026-12-06 ("yes, lift the cap"), so a PR with a FAIL is re-reviewed on every
+  new head until the guard.
 
 An explicit re-review request by Tim or the orchestrator in a comment overrides (b) and (c), not (a).
 
