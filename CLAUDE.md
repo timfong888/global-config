@@ -183,7 +183,7 @@ Individual skill files live in `.claude/skills/`. Each skill is loaded via the `
 
 ## Code Review
 
-Before creating a pull request, run the repo's own review skill if it has one, else the built-in `/code-review`. After the PR is opened, the Blocks PR automation runs the cross-model review; do not run it yourself unless asked.
+Before creating a pull request, run the repo's own review skill if it has one, else the built-in `/code-review`. After the PR is opened, the Blocks PR automation will post a review. On **routine PRs** (features, fixes, docs, settings, tests — per [orchestrator/docs/rules.md §5](https://github.com/timfong888/orchestrator/blob/main/docs/rules.md)), the result is advisory and does not block merging. On **gated PRs** (charging, credits, paywall, sign-in, secrets, data migrations), the review result is a gate requirement. Do not run it yourself unless asked — the review runs automatically and a duplicate wastes cycles.
 
 ## Post-Clone Setup
 
