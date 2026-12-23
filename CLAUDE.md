@@ -183,7 +183,7 @@ Individual skill files live in `.claude/skills/`. Each skill is loaded via the `
 
 ## Code Review
 
-Before creating a pull request, run the repo's own review skill if it has one, else the built-in `/code-review`. After the PR is opened, the Blocks PR automation runs the cross-model review; do not run it yourself unless asked.
+Before creating a pull request, run the repo's own review skill if it has one, else the built-in `/code-review`. After the PR is opened, the Blocks PR automation may post a review; on routine PRs (Fast, Standard, Complex) its result is advisory. Do not run it yourself unless asked.
 
 ## Post-Clone Setup
 
