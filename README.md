@@ -10,6 +10,7 @@ everything here is merged into *every* Blocks session — the sandbox, Slack, Gi
 | `mcp-servers/` | MCP servers published from this repo (currently `aurora`). |
 | `scripts/validate_skills.py` | Pre-merge check that every skill is discoverable and unique. |
 | `SKILLS-INVENTORY.md` | Decision record: what was kept, merged, and dropped, and why. |
+| `CHANGELOG.md` | What changed and when (vendored skills, upstream SHAs, local edits). |
 
 ## Skills
 
