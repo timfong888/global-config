@@ -83,3 +83,4 @@ These notes are not part of the source skill. The rules above are unchanged.
 - The product's own rules win, as the second paragraph says. That includes product tenets in the repo's plans, such as source and date shown on a page. Cite the plan when you keep something the rules would delete.
 - In an autonomous session, the Process step "wait for a choice" means: post the options and your recommendation on the ticket, then build the recommendation. Do not stop the run.
 - Web-only rules (URL state, scrollbars, laptop fold) do not apply to native mobile screens. Every other rule does.
+- Keep a format hint or limit the user needs before they submit, such as `YYYY-MM-DD` on a date field. Delete only sublabels that repeat the label.
